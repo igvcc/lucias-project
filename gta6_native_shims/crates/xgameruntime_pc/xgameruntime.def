@@ -1,8 +1,0 @@
-LIBRARY xgameruntime
-EXPORTS
-    InitializeApiImpl
-    InitializeApiImplEx
-    InitializeApiImplEx2
-    QueryApiImpl
-    UninitializeApiImpl
-    XErrorReport
